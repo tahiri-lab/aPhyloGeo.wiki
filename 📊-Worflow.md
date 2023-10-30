@@ -1,5 +1,3 @@
-## Workflow
-
 ![](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow.png)
 
 
