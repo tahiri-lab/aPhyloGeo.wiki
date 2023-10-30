@@ -1,6 +1,6 @@
 ## Workflow
 
-![](./img/workflow.png)
+![](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow.png)
 
 
 Figure 1: The workflow of the algorithm. The operations within this workflow include several blocks. The blocks are highlighted with three different colors.
