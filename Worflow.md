@@ -1,3 +1,5 @@
+📊 Exploring the aPhyloGeo workflow is essential to harness the full potential of this bioinformatics pipeline. Follow these steps to perform phylogeographic analysis effectively:
+
 ![](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow.png)
 
 
