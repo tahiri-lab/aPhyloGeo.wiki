@@ -1,6 +1,6 @@
 📊 Exploring the aPhyloGeo workflow is essential to harness the full potential of this bioinformatics pipeline. Follow these steps to perform phylogeographic analysis effectively:
 
-![](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/worflow_en.png)
+![](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/worflow.png)
 
 
 Figure 1: The workflow of the algorithm. The operations within this workflow include several blocks. The blocks are highlighted with three different colors.
