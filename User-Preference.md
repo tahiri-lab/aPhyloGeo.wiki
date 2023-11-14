@@ -2,7 +2,7 @@
 
 The `aPhyloGeo` software can be encapsulated in other applications and applied to other data by providing a YAML file. This file will include a set of parameters for easy handling.
 
-## Configuration File Example
+# Configuration File Example
 
 ```yaml
 file_name: './datasets/example/geo.csv'
