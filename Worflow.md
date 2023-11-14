@@ -1,6 +1,6 @@
 📊 Exploring the aPhyloGeo workflow is essential to harness the full potential of this bioinformatics pipeline. Follow these steps to perform phylogeographic analysis effectively:
 
-## Figure 1: Algorithm Workflow
+## Algorithm Workflow
 
 ![Algorithm Workflow](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow_en.png)
 
@@ -14,11 +14,11 @@ The diagram below illustrates the workflow of the algorithm, consisting of sever
 
 This third block is pivotal to the study, forming the basis from which users obtain output data with essential calculations. Our approach is optimal, adapting to various computing environments through elasticity and utilizing parallelism and available GPUs/CPUs based on resource usage per unit of computation. This flexibility enables efficient processing of a single genetic window, as outlined in the workflow below.
 
-### Multiprocessing
+## Multiprocessing
 
 The algorithm supports multiprocessing, allowing simultaneous analysis of multiple windows. This feature is particularly recommended for large datasets.
 
-### Dependencies
+## Dependencies
 
 This work relies on the following software packages:
 
