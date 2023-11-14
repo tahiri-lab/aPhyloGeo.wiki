@@ -45,11 +45,11 @@ There are 10 main options accessible to the user in the YAML configuration file:
 1. **Fit Method**: Gap selection elongation
    - '1' for Wider Fit by elongating with Gap (starAlignment)
    - '2' for Narrow-fit prevent elongation with gap when possible
-1. **Tree inference method**: The choice of inference methods
+1. **Tree Inference Method**: The choice of inference methods
    - '1' for BioPython consensus tree
    - '2' for FastTree application
-1. **Rate similarity**: The rate similarity between sequence to reduce and remove the sub-MSA with hight value of similarity
-1. **Method similarity**: The choice of similarity methods
+1. **Rate Similarity**: The rate similarity between sequences to reduce and remove the sub-MSA with a high value of similarity
+1. **Method Similarity**: The choice of similarity methods
    - '1' for Hamming distance
    - '2' for Levenshtein distance
    - '3' for Damerau-Levenshtein distance
