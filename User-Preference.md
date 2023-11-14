@@ -25,7 +25,7 @@ rate_similarity: 90
 method_similarity: '1' # 1: Hamming distance, 2: Levenshtein distance, 3: Damerau-Levenshtein distance, 4: Jaro similarity, 5: Jaro-Winkler similarity, 6: Smith–Waterman similarity, 7: Jaccard similarity, 8: Sørensen-Dice similarity
 ```
 
-There are 10 main options accessible to the user in the YAML configuration file:
+There are 11 main options accessible to the user in the YAML configuration file:
 
 1. **Bootstrap Threshold**: Number of replicates threshold to be generated for each sub-MSA (each position of the sliding window)
 1. **Distance Threshold**: Distance threshold between genetic tree and climatic tree for each sub-MSA (each position of the sliding window)
