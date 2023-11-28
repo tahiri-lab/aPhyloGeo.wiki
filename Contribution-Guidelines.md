@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Thank you for considering contributing to **aPhyloGeo**! We welcome your help in making this project even better.
 
 ## How to Contribute
