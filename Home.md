@@ -13,7 +13,7 @@ Developed under the scholarly guidance of Professor [Tahiri Nadia](https://tahir
 
 ## Getting Started
 
-To get started with **aPhyloGeo**, visit the [official documentation](https://tahirinadia.github.io/) for detailed instructions and usage guidelines.
+To get started with **aPhyloGeo**, visit the [official documentation](https://github.com/tahiri-lab/aPhyloGeo/wiki) for detailed instructions and usage guidelines.
 
 ## Contributions
 
