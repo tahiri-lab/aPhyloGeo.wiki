@@ -1,28 +1,24 @@
-**aPhyloGeo**: An Open-Source, Multi-Platform Bioinformatics Pipeline
+# aPhyloGeo
 
-[![Tahiri Lab](https://tahirinadia.github.io/)](https://tahirinadia.github.io/)
+**aPhyloGeo** is an open-source, multi-platform package designed by the [Tahiri Lab](https://tahirinadia.github.io/) at the University of Sherbrooke. It is implemented in Python and serves as an advanced bioinformatics pipeline meticulously engineered for the intricate investigation of phylogeography.
 
-**Overview:**
-`aPhyloGeo` is a sophisticated bioinformatics pipeline designed by the [Tahiri Lab](https://tahirinadia.github.io/) at the University of Sherbrooke. This open-source, cross-platform package, implemented in Python, is tailored for the intricate exploration of phylogeography.
+Developed under the scholarly guidance of Professor [Tahiri Nadia](https://tahirinadia.github.io/) and her research team at the University of Sherbrooke, Quebec, Canada, this open-source, cross-platform application has been crafted with great care using the Python programming language.
 
-**Features:**
-- Advanced phylogeographic analysis
-- Meticulously engineered algorithms
-- Developed under the guidance of Professor [Tahiri Nadia](https://tahirinadia.github.io/) and her research team
+## Features
 
-**Usage:**
-The application is well-suited for researchers and scientists interested in detailed phylogeographic investigations. Its carefully crafted design ensures reliable results.
+- Advanced bioinformatics pipeline
+- Meticulously engineered for phylogeography investigation
+- Open-source and cross-platform
+- Developed by [Tahiri Lab](https://tahirinadia.github.io/) at the University of Sherbrooke
 
-**How to Contribute:**
-Contributions are welcome! Feel free to fork the repository, submit issues, or contribute to ongoing discussions. Join us in advancing the field of bioinformatics.
+## Getting Started
 
-**Installation:**
-To get started, refer to the [official documentation](https://tahirinadia.github.io/documentation) for installation instructions and usage guidelines.
+To get started with **aPhyloGeo**, visit the [official documentation](https://tahirinadia.github.io/) for detailed instructions and usage guidelines.
 
-**Support:**
-For any queries or assistance, reach out to the [Tahiri Lab](https://tahirinadia.github.io/contact) team.
+## Contributions
 
-**Acknowledgments:**
-We extend our gratitude to the contributors and users who have helped shape and improve `aPhyloGeo`.
+We welcome contributions! If you would like to contribute to the project, please follow our [contribution guidelines](CONTRIBUTING.md).
 
-*Crafted with care using the Python programming language.*
+## License
+
+This project is licensed under the [MIT License](LICENSE).
