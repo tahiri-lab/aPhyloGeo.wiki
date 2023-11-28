@@ -1,6 +1,6 @@
 # aPhyloGeo
 
-**aPhyloGeo** is an open-source, multi-platform package designed by the [Tahiri Lab](https://tahirinadia.github.io/) at the University of Sherbrooke. Implemented in Python, it serves as an advanced bioinformatics pipeline meticulously engineered for the intricate investigation of phylogeography.
+**aPhyloGeo** is an open-source, multi-platform package designed by the [Tahiri Lab](https://tahirinadia.github.io/) at the University of Sherbrooke, Quebec, Canada. Implemented in Python, it serves as an advanced bioinformatics pipeline meticulously engineered for the intricate investigation of phylogeography.
 
 ## Features
 
