@@ -1,4 +1,5 @@
-Welcome to the aPhyloGeo wiki!
+## Welcome to the `aPhyloGeo` wiki!
+
 `aPhyloGeo` is an advanced bioinformatics pipeline, meticulously engineered for the intricate investigation of phylogeography. It was developed under the scholarly guidance of Professor [Tahiri Nadia](https://tahirinadia.github.io/) and her research team at the University of Sherbrooke, Quebec, Canada. This open-source, cross-platform application is implemented with great care in the Python programming language.
 
 The central function of `aPhyloGeo` is the extraction of phylogenetic trees from climatic datasets that are intricately linked to the precise geographical coordinates of sample collection sites. This process involves the rigorous analysis of various climatic parameters, such as temperature, precipitation, and other environmental factors. These climatic trees serve as fundamental elements in elucidating the evolutionary and biogeographic history of species.
