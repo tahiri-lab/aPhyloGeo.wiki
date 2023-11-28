@@ -6,3 +6,4 @@ Wiki
 Available analyses
 
 Misc
+* [User preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
