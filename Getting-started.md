@@ -1,5 +1,3 @@
-# Getting Started with aPhyloGeo
-
 Welcome to **aPhyloGeo**! This guide will help you set up and use the project with Poetry and Makefile.
 
 ## Prerequisites
