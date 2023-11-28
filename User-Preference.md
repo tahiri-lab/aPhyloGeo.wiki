@@ -1,5 +1,3 @@
-# aPhyloGeo Configuration
-
 The `aPhyloGeo` software can be encapsulated in other applications and applied to other data by providing a YAML file. This file will include a set of parameters for easy handling.
 
 # Configuration File Example
