@@ -27,7 +27,7 @@ If you find a bug or have a suggestion, please open an issue on the [issue track
 To set up the development environment, follow these steps:
 
 1. Clone the repository: `git clone https://github.com/tahiri-lab/aPhyloGeo.git`.
-2. Install dependencies: `npm install` or `yarn install`.
+2. Install dependencies: `poetry install` or `poetry shell`.
 
 ## License
 
