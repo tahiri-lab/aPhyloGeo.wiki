@@ -26,8 +26,13 @@ If you find a bug or have a suggestion, please open an issue on the [issue track
 
 To set up the development environment, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/tahiri-lab/aPhyloGeo.git`.
-2. Install dependencies: `poetry install` or `poetry shell`.
+1. install poetry if you dont already have it: 
+      The best practice is to install it with their setup: [Poetry Setup](https://python-poetry.org/docs/#installation) 
+      OR it can be simply installed with `pip install poetry`.
+2. Clone the repository: `git clone https://github.com/tahiri-lab/aPhyloGeo.git`.
+3. Install dependencies: `poetry install` (poetry create and handle the Virtual Environment for you).
+4. Open the Venv: `poetry shell`
+5. `(aphylogeo-py3.11) python.exe aphylogeo/main.py`
 
 ## License
 
