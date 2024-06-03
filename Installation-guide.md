@@ -6,6 +6,9 @@ Ensure you have the following installed on your machine:
 
 - [Python](https://www.python.org/) 
 - [Poetry](https://python-poetry.org/) 
+    ```bash
+    pip install poetry
+    ```
 
 ## Installation
 
@@ -23,10 +26,17 @@ To install **aPhyloGeo**, follow these steps:
     cd aPhyloGeo
     ```
 
-3. Install dependencies with Poetry:
+3. Install dependencies 
+    a. with Poetry:
 
     ```bash
     poetry install
+    ```
+
+    b. with pip:
+
+    ```bash
+    pip install - requirements.txt
     ```
 
 ## Usage
