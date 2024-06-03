@@ -25,6 +25,24 @@ To sum up, aPhyloGeo generates an `output.csv` file containing analysis results.
 
 
 ## Prerequisites
+
+### System Requirements
+* **Operating System:** Windows, macOS, or Linux.
+* **Python:** [Python](https://www.python.org) 3.8 or higher.
+
+### Key Features of aPhyloGeo
+* **Multi-Platform:** Works seamlessly on Windows, macOS, and Linux.
+* **Flexible Analysis:** Supports various phylogeographic analyses, including:
+
+     - Identifying genetic lineages and their geographic origins
+
+     - Assessing the impact of climate on genetic diversity
+
+     - Visualizing genetic and geographic relationships
+
+* **Customizable:** Tailor analyses using a configuration file to fit your specific research questions.
+* **Open Source:** Freely available and encourages contributions from the research community.
+
 Before you begin, ensure you have the following installed:
 ```bash 
 pip install pandas aphylogeo
