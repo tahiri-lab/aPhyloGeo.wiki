@@ -9,8 +9,15 @@ ranged from 2.9 g/kg to 19.2 g/kg with an average of 8.3 g/kg. The variability o
 
 The algorithm takes two files as input with the following definitions:
 
-- 🧬 **Genetic file** with fasta extension. The first file or set of files will contain the genetic sequence information of the species sets selected for the study. The name of the file must allow to know the name of the gene. It is therefore strongly recommended to follow the following nomenclature gene_name.fasta.
-- ⛅ **Climatic file** with csv extension. The second file will contain the habitat information for the species sets selected for the study. Each row will represent the species identifier and each column will represent a climate condition.
+- 🧬 **Genetic file** with FASTA extension. The first file or set of files will contain the genetic sequence information of the species sets selected for the study. The name of the file must allow to know the name of the gene. It is therefore strongly recommended to follow the following nomenclature gene_name.fasta. It should contain genetic variants (e.g., SNPs) and their associated metadata (e.g., sample IDs, location information). Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/sequences.fasta) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) directory for guidance.
+- ⛅ **Climatic file** with csv extension (Comma-Separated Values). The second file will contain the habitat information for the species sets selected for the study. Each row will represent the species identifier and each column will represent a climate condition. It should include relevant climatic variables (e.g., temperature, precipitation) for each geographic location represented in your genetic data and must be clearly labeled to match the expected format. Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/geo.csv) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) directory for guidance.
+
+### Preparing Your Data
+
+
+Include relevant climatic variables (e.g., temperature, precipitation) for each geographic location represented in your genetic data.
+Column Headers: Must be clearly labeled to match the expected format. Refer to the example files in the datasets directory for guidance.
+
 
 ## Output
 The algorithm will return a csv file that contains information from all relevant MSAs (see Workflow Section for more details). The sliding windows of interest are those with interesting bootstrap support (i.e., indicating the robustness of the tree) and high similarity to the climate condition in question (i.e., based on the `LS` value). They will indicate, among other things, the name of the gene, the position of the beginning and end of the sliding window, the average bootstrap value, the LS value and finally the climatic condition for which this genetic zone would explain the adaptation of the species in a given environment.
