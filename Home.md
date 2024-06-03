@@ -15,7 +15,7 @@ To begin using **aPhyloGeo**, refer to the [official documentation](https://gith
 
 ## Contributions
 
-We welcome contributions! If you would like to contribute to the project, please follow our [contribution guidelines](CONTRIBUTING.md).
+We welcome contributions! If you would like to contribute to the project, please follow our [contribution guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines).
 
 ## License
 
