@@ -1,7 +1,7 @@
 Wiki
 * [Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
 * [Installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide)
-* [Getting started](https://github.com/tahiri-lab/aPhyloGeo/wiki/Getting-started)
+* [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/Tutorial)
 
 Available analyses
 * [Sequence similarity algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/Sequence-similarity-algorithms)
