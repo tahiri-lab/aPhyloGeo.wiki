@@ -21,7 +21,7 @@ Ensure that your contributions pass all existing tests. If you add new features,
 ## Reporting Issues
 
 If you find a bug or have a suggestion, please open an issue on the [issue tracker](https://github.com/tahiri-lab/aPhyloGeo/issues).
-You can create our [good first issue](https://github.com/tahiri-lab/aPhyloGeo/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+You can create your [good first issue](https://github.com/tahiri-lab/aPhyloGeo/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 
 ## Development Setup
