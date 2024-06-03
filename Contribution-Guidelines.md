@@ -2,7 +2,7 @@ Thank you for considering contributing to **aPhyloGeo**! We welcome your help in
 
 ## How to Contribute
 
-If you're new to open source, you can check out our [good first issue](https://github.com/tahiri-lab/aPhyloGeo/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) issues to get started.
+If you are new to open source, follow the next steps:
 
 1. Fork the repository.
 2. Create a new branch: `git checkout -b feature-name`.
@@ -21,6 +21,8 @@ Ensure that your contributions pass all existing tests. If you add new features,
 ## Reporting Issues
 
 If you find a bug or have a suggestion, please open an issue on the [issue tracker](https://github.com/tahiri-lab/aPhyloGeo/issues).
+You can create our [good first issue](https://github.com/tahiri-lab/aPhyloGeo/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
 
 ## Development Setup
 
