@@ -21,6 +21,8 @@ Column Headers: Must be clearly labeled to match the expected format. Refer to t
 
 ## Output
 The algorithm will return a csv file that contains information from all relevant MSAs (see Workflow Section for more details). The sliding windows of interest are those with interesting bootstrap support (i.e., indicating the robustness of the tree) and high similarity to the climate condition in question (i.e., based on the `LS` value). They will indicate, among other things, the name of the gene, the position of the beginning and end of the sliding window, the average bootstrap value, the LS value and finally the climatic condition for which this genetic zone would explain the adaptation of the species in a given environment.
+To sum up, aPhyloGeo generates an `output.csv` file containing analysis results. Additional visualizations (e.g., maps, plots) may be generated based on your configuration.
+
 
 ## Prerequisites
 Before you begin, ensure you have the following installed:
@@ -86,3 +88,6 @@ Save the aligned sequences and genetic trees to JSON files:
 alignements.save_to_json(f"./results/aligned_{Params.reference_gene_file}.json")
 trees.save_trees_to_json("./results/geneticTrees.json")
 ```
+
+### Configuration
+Open the [params.yaml](https://github.com/tahiri-lab/aPhyloGeo/blob/main/aphylogeo/params.yaml) file and adjust parameters as needed. This includes specifying the paths to your input files, choosing analysis methods, and setting visualization preferences.
