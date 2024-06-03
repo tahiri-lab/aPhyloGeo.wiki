@@ -27,6 +27,7 @@ To install **aPhyloGeo**, follow these steps:
     ```
 
 3. Install dependencies 
+    
     a. with Poetry:
 
     ```bash
@@ -36,7 +37,7 @@ To install **aPhyloGeo**, follow these steps:
     b. with pip:
 
     ```bash
-    pip install - requirements.txt
+    pip install -r requirements.txt
     ```
 
 ## Usage
