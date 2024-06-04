@@ -36,6 +36,15 @@ To set up the development environment, follow these steps:
 4. Open the Venv: `poetry shell`
 5. `(aphylogeo-py3.11) python.exe aphylogeo/main.py`
 
+## Common Tasks
+
+### Running Tests
+
+To run tests, use the Makefile:
+
+```bash
+make test
+
 ## License
 
 By contributing, you agree that your contributions will be licensed under the [MIT License](LICENSE).
