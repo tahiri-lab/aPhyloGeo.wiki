@@ -6,6 +6,7 @@ Ensure you have the following installed on your machine:
 
 - [Python](https://www.python.org/) 
 - [Poetry](https://python-poetry.org/) 
+
     ```bash
     pip install poetry
     ```
