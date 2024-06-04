@@ -44,14 +44,15 @@ To sum up, aPhyloGeo generates an `output.csv` file containing analysis results.
 * **Open Source:** Freely available and encourages contributions from the research community.
 
 Before you begin, ensure you have the following installed:
-```bash 
+```bash
 pip install pandas aphylogeo
 ```
 
 ## Step-by-Step Guide
 ### Import Necessary Modules:
 Start by importing the required modules:
-```bash 
+
+```python3 
 import pandas as pd
 import time
 from aphylogeo.alignement import AlignSequences
@@ -62,22 +63,24 @@ from aphylogeo.genetic_trees import GeneticTrees
 
 ### Load Parameters and Sequence File
 Load parameters from a configuration file and load the sequence file:
-```bash 
+
+```python3
 Params.load_from_file()
 sequenceFile = utils.loadSequenceFile(Params.reference_gene_filepath)
 align_sequence = AlignSequences(sequenceFile)
 ```
 
-
 ### Load Climatic Data
 Load the climatic data using pandas:
-```bash 
+
+```python3 
 climatic_data = pd.read_csv(Params.file_name)
 ```
 
 ### Align Sequences
 Align the sequences and measure the time taken for the alignment:
-```bash 
+
+```python3 
 print("\nStarting alignment")
 start_time = time.time()
 alignements = align_sequence.align()
@@ -88,21 +91,24 @@ print(f"Elapsed time: {elapsed_time} seconds")
 
 ### Generate Genetic Trees
 Generate genetic trees from the aligned sequences:
-```bash 
+
+```python3 
 geneticTrees = utils.geneticPipeline(alignements.msa)
 trees = GeneticTrees(trees_dict=geneticTrees, format="newick")
 ```
 
 ### Generate Climatic Trees and Filter Results
 Generate climatic trees and filter the results:
-```bash 
+
+```python3 
 climaticTrees = utils.climaticPipeline(climatic_data)
 utils.filterResults(climaticTrees, geneticTrees, climatic_data)
 ```
 
 ### Save Results
 Save the aligned sequences and genetic trees to JSON files:
-```bash 
+
+```python3 
 alignements.save_to_json(f"./results/aligned_{Params.reference_gene_file}.json")
 trees.save_trees_to_json("./results/geneticTrees.json")
 ```
