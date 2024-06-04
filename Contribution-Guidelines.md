@@ -17,6 +17,11 @@ Please adhere to the coding style of the project. If in doubt, check the existin
 ## Testing
 
 Ensure that your contributions pass all existing tests. If you add new features, include relevant tests.
+To run tests, use the Makefile:
+
+```bash
+make test
+```
 
 ## Reporting Issues
 
@@ -35,14 +40,6 @@ To set up the development environment, follow these steps:
 3. Install dependencies: `poetry install` (poetry create and handle the Virtual Environment for you).
 4. Open the Venv: `poetry shell`
 5. `(aphylogeo-py3.11) python.exe aphylogeo/main.py`
-
-## Common Tasks (Running Tests)
-
-To run tests, use the Makefile:
-
-```bash
-make test
-```
 
 ## License
 
