@@ -119,7 +119,7 @@ Open the [params.yaml](https://github.com/tahiri-lab/aPhyloGeo/blob/main/aphylog
 
 ## Understanding geneticTrees.json
 
-This file contains a collection of phylogenetic trees in the standard **Newick format**, which represents evolutionary relationships between organisms or genetic sequences. Each tree is a hypothesis about the analyzed lineages' relationships based on genetic data.
+This file contains a collection of phylogenetic trees in the standard **Newick format**, representing hypothesized evolutionary relationships between organisms or genetic sequences. Each tree is inferred from genetic data within a specific window, with the window size and step size influencing the relationships depicted.
 
 ### Key Elements of Newick Format
 
@@ -131,7 +131,7 @@ This file contains a collection of phylogenetic trees in the standard **Newick f
 
 ### Example Interpretation
 
-Let's examine the tree labeled '0_199':
+Let's examine the tree labeled '0_199' which shows the evolutionary relationships inferred from the MSA segment starting at position 0 and ending at position 199.
 
 ```
 (ON129429:0.00000,(OL989074:0.13065,OU471040:0.00000)100.00:0.06799,(ON134852:0.08040,OM739053:0.00000)88.00:0.00000):0.00000;
@@ -139,15 +139,22 @@ Let's examine the tree labeled '0_199':
 
 This tree suggests:
 
-* **Two Main Groups:** The lineages split into two primary groups:
-    * (ON129429)
-    * (OL989074, OU471040) and (ON134852, OM739053)
-* **Closer Relationship:** OL989074 and OU471040 are more closely related than the other lineages.
-* **Bootstrap Support:**  The numbers "100.00" and "88.00" indicate strong statistical support for their respective groupings.
+The tree labeled '0_199' reveals the following:
+
+* **Two Main Groups:** The analyzed sequences cluster into two distinct groups:
+    * **ON129429:** This sequence is an outlier, diverging early in the tree and suggesting a more distant evolutionary relationship to the other sequences.
+    * **Two Clades:** The remaining sequences form two well-supported clades (subgroups):
+        * **Clade 1:** OL989074 and OU471040
+        * **Clade 2:** ON134852 and OM739053
+
+* **Closer Relationships Within Clades:** The sequences within each clade share a closer evolutionary relationship than with sequences in the other clade.
+
+* **Strong Statistical Support:** The high bootstrap values of 100.00 and 88.00 indicate strong statistical confidence in the inferred relationships within the two clades, respectively.
+
 
 ### Why Multiple Trees?
 
-The file contains multiple trees due to the inherent uncertainty in phylogenetic inference. Each tree represents a slightly different, plausible hypothesis, showing the range of possible evolutionary scenarios supported by the data.
+The file contains multiple phylogenetic trees due to the window size and step size parameters in the YAML file used to analyze the MSA. This approach allows for the exploration of different evolutionary scenarios and accounts for the inherent uncertainty in phylogenetic inference. Each tree represents a plausible hypothesis supported by the data, highlighting the range of possible evolutionary relationships between the sequences.
 
 ### Tools for Visualization
 
@@ -156,11 +163,14 @@ Visualize these trees using:
 * **FigTree:** [http://tree.bio.ed.ac.uk/software/figtree/](http://tree.bio.ed.ac.uk/software/figtree/)
 * **iTOL:** [https://itol.embl.de/](https://itol.embl.de/)
 * **R/Python Packages:** `ape`, `phytools` (R) or `Bio.Phylo` (Python)
+* **Trex-online:** [trex.uqam.ca](http://www.trex.uqam.ca/index.php?action=newick&project=trex)
 
 ### Important Considerations
 
-* **Multiple Trees = Uncertainty:** The presence of multiple trees means there isn't one definitive answer, but a range of possibilities.
-* **Interpret the Collection:** Analyze all the trees together to understand the full spectrum of supported evolutionary scenarios.
+The presence of multiple phylogenetic trees in this file is a result of the sliding window approach and varying parameters employed during the analysis of the multiple sequence alignment (MSA). This methodological approach acknowledges the inherent uncertainty in reconstructing evolutionary histories from finite sequence data.
+Each tree represents a plausible hypothesis supported by the data within a specific window, and the collection of trees as a whole illustrates the range of potential evolutionary scenarios.
+Analyzing the consistent patterns and conflicting hypotheses across all trees will provide a more comprehensive understanding of the possible evolutionary relationships among the sequences.
+
 
 ### Further Analysis (Optional)
 
