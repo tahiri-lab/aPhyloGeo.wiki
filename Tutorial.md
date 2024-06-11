@@ -166,5 +166,3 @@ Visualize these trees using:
 
 * **Consensus Trees:** Calculate a consensus tree that summarizes the most common patterns across all trees.
 * **Identify Clades:** Focus on specific groups (clades) of interest for further investigation. 
-
-Let me know if you'd like any other modifications or additions to this wiki page! 
