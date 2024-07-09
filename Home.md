@@ -11,7 +11,7 @@
 
 ## Getting Started
 
-To begin using **aPhyloGeo**, refer to the [official documentation](https://github.com/tahiri-lab/aPhyloGeo/wiki) for detailed instructions and usage guidelines.
+To begin using **aPhyloGeo**, refer to the [installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide) for detailed instructions and usage guidelines.
 
 ## Contributions
 
