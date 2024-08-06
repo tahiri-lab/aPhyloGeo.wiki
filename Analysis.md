@@ -52,7 +52,7 @@ These values underscore genetic differentiation and significant species delimita
 - **Wind Speed (m/s) Correlation**: Positions 560-569 nucleotides show high sensitivity to wind speed, indicating possible adaptations to wind-related environmental changes.
 - **Oxygen Concentration (mg/L) Correlation**: Positions 1210-1219 nucleotides display high sensitivity to oxygen concentration, suggesting adaptations to oxygen availability in different habitats.
 
-Interesting elements from the genetic data and aPhyloGeo analysis support the findings regarding the impact of climatic and geographic factors on Cumacea species distribution and genetic differentiation. Genetic evidence and environmental correlations highlight the role of natural selection in shaping marine biodiversity in response to climatic variations. Further analyses using tools like aPhyloGeo can provide deeper insights into the intricate relationships between genetics and environmental factors in marine ecosystems. 
+Interesting elements from the genetic data and aPhyloGeo analysis support the findings regarding the impact of climatic and geographic factors on Cumacea species distribution and genetic differentiation. Genetic evidence and environmental correlations highlight the role of natural selection in shaping marine biodiversity in response to climatic variations. 
 
 #Future Research Directions:
 
