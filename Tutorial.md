@@ -186,8 +186,3 @@ Analyzing the consistent patterns and conflicting hypotheses across all trees wi
 * **Identify Clades:** Focus on specific groups (clades) of interest for further investigation. 
 
 
-
-***
-
-## Example of analysis 
-
