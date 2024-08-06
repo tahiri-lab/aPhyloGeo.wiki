@@ -28,7 +28,7 @@ The study utilized genetic and environmental analyses to understand biogeographi
 - **Species Richness and Cryptic Species**: Low variability in genetic distances supports the discovery of cryptic species, corroborating the findings of hidden diversity.
 
 ## Phylogeographic Analysis
-Analysis using aPhyloGeo software provides additional context (see next Figure 1 and Figure 2):
+Analysis using aPhyloGeo software provides additional context (see next Figures 1a and 1b):
 - **Climatic Influence**: Significant correlation between genetic sequences and environmental factors, specifically:
   - **Wind Speed (m/s)**: High correlation with genetic variation between positions 560 and 569 nucleotides.
   - **Oxygen Concentration (mg/L)**: High correlation with genetic variation between positions 1210 and 1219 nucleotides.
