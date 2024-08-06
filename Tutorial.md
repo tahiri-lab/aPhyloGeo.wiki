@@ -1,28 +1,38 @@
 ## Description
+###  Cumacea (Crustacea: Peracarida) from the deep North Atlantic to the Arctic Ocean
+## Description
+The study area was located in a northern region of the North Atlantic, including the Icelandic Sea, the Denmark Strait, and the Norwegian Sea. The specimens examined were collected as part of the IceAGE project (Icelandic marine Animals: Genetic and Ecology; Cruise ship M85/3 in 2011), which studied the deep continental slopes and abyssal waters around Iceland [Meißner et al., 2018](https://doi.org/10.1007/s12526-018-0884-7). The sampling period for the included specimens was from August 30 to September 22, 2011, and they were collected at depths ranging from 316 to 2568 m. Information on the sampling plan, sample processing, DNA extraction steps, PCR amplification, sequencing, and extracted and aligned DNA sequences is available in the [Uhlir et al., 2021](https://doi.org/10.7717/peerj.12379) article. Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/Cumacea.fasta) and [csv file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/Cumacea.csv) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/) directory for guidance.
+
+
+
+***
+
+
+###  Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+
 In a previous study (Koshkarov et al., 2022), a total of 38 distinct genetic lineages were identified across the species' range. For this specific analysis, we focused on 5 of these lineages, selected for their pronounced regional characteristics and relevance to our research. Based on location information, complete nucleotide sequencing data for these 5 lineages was collected from the [NCBI Virus website](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/). In the case of the availability of multiple sequencing results for the same lineage in the same country, we selected the sequence whose collection date was closest to the earliest date presented. If there are several sequencing results for the same country on the same date, the sequence with the least number of ambiguous characters (N pernucleotide) is selected.
 
 Although the selection of samples was based on the phylogenetic cluster of lineage and transmission, most of the sites involved represent different meteorological conditions. The 5 samples involved temperatures ranging from -4 C to 32.6 C, with an average temperature of 15.3 C. The Specific humidity
-ranged from 2.9 g/kg to 19.2 g/kg with an average of 8.3 g/kg. The variability of Wind speed and All sky surface shortwave downward irradiance was relatively small across samples compared to other parameters. The Wind speed ranged from 0.7 m/s to 9.3 m/s with an average of 4.0 m/s, and All sky surface shortwave downward irradiance ranged from 0.8 kW-hr/m2/day to 8.6 kW-hr/m2/day with an average of 4.5 kW-hr/m2/day. In contrast to the other parameters, 75% of the cities involved receive less than 2.2 mm of precipitation per day, and only 5 cities have more than 5 mm of precipitation per day. The minimum precipitation is 0 mm/day, the maximum precipitation is 12 mm/day, and the average value is 2.1 mm/day.
+ranged from 2.9 g/kg to 19.2 g/kg with an average of 8.3 g/kg. The variability of Wind speed and All sky surface shortwave downward irradiance was relatively small across samples compared to other parameters. The Wind speed ranged from 0.7 m/s to 9.3 m/s with an average of 4.0 m/s, and All sky surface shortwave downward irradiance ranged from 0.8 kW-hr/m2/day to 8.6 kW-hr/m2/day with an average of 4.5 kW-hr/m2/day. In contrast to the other parameters, 75% of the cities involved receive less than 2.2 mm of precipitation per day, and only 5 cities have more than 5 mm of precipitation per day. The minimum precipitation is 0 mm/day, the maximum precipitation is 12 mm/day, and the average value is 2.1 mm/day. Refer to the [fasta file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/sequences.fasta) and [csv file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/geo.csv) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) directory for guidance.
 
+
+***
 
 ## Input
 
 The algorithm takes two files as input with the following definitions:
 
-- 🧬 **Genetic file** with FASTA extension. The first file or set of files will contain the genetic sequence information of the species sets selected for the study. The name of the file must allow to know the name of the gene. It is therefore strongly recommended to follow the following nomenclature gene_name.fasta. It should contain genetic variants (e.g., SNPs) and their associated metadata (e.g., sample IDs, location information). Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/sequences.fasta) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) directory for guidance.
-- ⛅ **Climatic file** with csv extension (Comma-Separated Values). The second file will contain the habitat information for the species sets selected for the study. Each row will represent the species identifier and each column will represent a climate condition. It should include relevant climatic variables (e.g., temperature, precipitation) for each geographic location represented in your genetic data and must be clearly labeled to match the expected format. Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/example/geo.csv) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) directory for guidance.
+- 🧬 **Genetic file** with FASTA extension. The first file or set of files will contain the genetic sequence information of the species sets selected for the study. The name of the file must allow to know the name of the gene. It is therefore strongly recommended to follow the following nomenclature gene_name.fasta. It should contain genetic variants (e.g., SNPs) and their associated metadata (e.g., sample IDs, location information). 
+- ⛅ **Climatic file** with csv extension (Comma-Separated Values). The second file will contain the habitat information for the species sets selected for the study. Each row will represent the species identifier and each column will represent a climate condition. It should include relevant climatic variables (e.g., temperature, precipitation) for each geographic location represented in your genetic data and must be clearly labeled to match the expected format. 
 
 ### Preparing Your Data
-
 
 Include relevant climatic variables (e.g., temperature, precipitation) for each geographic location represented in your genetic data.
 Column Headers: Must be clearly labeled to match the expected format. Refer to the example files in the datasets directory for guidance.
 
-
 ## Output
-The algorithm will return a csv file that contains information from all relevant MSAs (see Workflow Section for more details). The sliding windows of interest are those with interesting bootstrap support (i.e., indicating the robustness of the tree) and high similarity to the climate condition in question (i.e., based on the `LS` value). They will indicate, among other things, the name of the gene, the position of the beginning and end of the sliding window, the average bootstrap value, the LS value and finally the climatic condition for which this genetic zone would explain the adaptation of the species in a given environment.
+The algorithm will return a csv file that contains information from all relevant MSAs (see Workflow Section for more details). The sliding windows of interest are those with interesting bootstrap support (i.e., indicating the robustness of the tree) and high similarity to the climate condition in question (i.e., based on the `RF`, `RFnorm`, `LS`, and `Euclidean` values). They will indicate, among other things, the name of the gene, the position of the beginning and end of the sliding window, the average bootstrap value, the LS value and finally the climatic condition for which this genetic zone would explain the adaptation of the species in a given environment.
 To sum up, aPhyloGeo generates an `output.csv` file containing analysis results. Additional visualizations (e.g., maps, plots) may be generated based on your configuration.
-
 
 ## Prerequisites
 
@@ -116,7 +126,6 @@ trees.save_trees_to_json("./results/geneticTrees.json")
 ### Configuration
 Open the [params.yaml](https://github.com/tahiri-lab/aPhyloGeo/blob/main/aphylogeo/params.yaml) file and adjust parameters as needed. This includes specifying the paths to your input files, choosing analysis methods, and setting visualization preferences.
 
-
 ## Understanding geneticTrees.json
 
 This file contains a collection of phylogenetic trees in the standard **Newick format**, representing hypothesized evolutionary relationships between organisms or genetic sequences. Each tree is inferred from genetic data within a specific window, with the window size and step size influencing the relationships depicted.
@@ -152,7 +161,6 @@ The tree labeled '0_199' reveals the following:
 
 * **Strong Statistical Support:** The high bootstrap values of 100.00 and 88.00 indicate strong statistical confidence in the inferred relationships within the two clades, respectively.
 
-
 ### Why Multiple Trees?
 
 The file contains multiple phylogenetic trees due to the window size and step size parameters in the YAML file used to analyze the MSA. This approach allows for the exploration of different evolutionary scenarios and accounts for the inherent uncertainty in phylogenetic inference. Each tree represents a plausible hypothesis supported by the data, highlighting the range of possible evolutionary relationships between the sequences.
@@ -172,8 +180,14 @@ The presence of multiple phylogenetic trees in this file is a result of the slid
 Each tree represents a plausible hypothesis supported by the data within a specific window, and the collection of trees as a whole illustrates the range of potential evolutionary scenarios.
 Analyzing the consistent patterns and conflicting hypotheses across all trees will provide a more comprehensive understanding of the possible evolutionary relationships among the sequences.
 
-
 ### Further Analysis (Optional)
 
 * **Consensus Trees:** Calculate a consensus tree that summarizes the most common patterns across all trees.
 * **Identify Clades:** Focus on specific groups (clades) of interest for further investigation. 
+
+
+
+***
+
+## Example of analysis 
+
