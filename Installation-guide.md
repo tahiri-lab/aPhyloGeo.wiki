@@ -24,7 +24,7 @@ To install **aPhyloGeo**, follow these steps:
 2. Change into the project directory:
 
     ```bash
-    cd aPhyloGeo
+    cd aphylogeo
     ```
 
 3. Install dependencies 
