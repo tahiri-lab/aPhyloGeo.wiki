@@ -21,13 +21,7 @@ To install **aPhyloGeo**, follow these steps:
     git clone https://github.com/tahiri-lab/aPhyloGeo.git
     ```
 
-2. Change into the project directory:
-
-    ```bash
-    cd aphylogeo
-    ```
-
-3. Install dependencies 
+2. Install dependencies 
     
     a. with Poetry:
 
