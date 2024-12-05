@@ -2,6 +2,7 @@ Wiki
 * [Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
 * [Installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide)
 * [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/Tutorial)
+  * [Using CLI](https://github.com/tahiri-lab/aPhyloGeo/wiki/Command%E2%80%90Line-Interface-(CLI)-for-aPhyloGeo)
 
 Available analyses
 * [Sequence similarity algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/Sequence-similarity-algorithms)
