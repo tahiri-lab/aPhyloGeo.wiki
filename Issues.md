@@ -29,7 +29,7 @@ source /Users/yourname/Library/Caches/pypoetry/virtualenvs/aphylogeo-abc123-py3.
 ```
 ---
 
-## Option 2: Bring ack `poetry shell`
+## Option 2: Bring back `poetry shell`
 
 If you prefer to use `poetry shell`, you can install the missing plugin:
 
