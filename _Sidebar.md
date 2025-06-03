@@ -12,5 +12,6 @@ Misc
 * [Worflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Worflow)
 * [User preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
 * [Issues](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issues)
+  * [Python 3.12 - Cython](https://github.com/tahiri-lab/aPhyloGeo/wiki/Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
 * [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/References)
 * [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines)
