@@ -11,5 +11,6 @@ Available analyses
 Misc
 * [Worflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Worflow)
 * [User preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
+* [Issues](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issues)
 * [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/References)
 * [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines)
