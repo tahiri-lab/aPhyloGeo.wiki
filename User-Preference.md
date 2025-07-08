@@ -24,6 +24,8 @@ preprocessing_genetic: 1                # Enable genetic preprocessing (1 = yes,
 preprocessing_climatic: 1               # Enable climatic preprocessing (1 = yes, 0 = no)
 preprocessing_threshold_genetic: 0.2    # Proportion of gaps allowed per column in genetic alignments
 preprocessing_threshold_climatic: 0.7   # Variance threshold for filtering climatic features
+permutations_mantel_test: 999 # Number of permutations for significance testing 
+mantel_test_method: "pearson" # Correlation method ('pearson', 'spearman', 'kendalltau')
 ```
 
 ## User Preferences Options:
@@ -48,5 +50,7 @@ preprocessing_threshold_climatic: 0.7   # Variance threshold for filtering clima
 18. **Climatic Preprocessing**: Enable or disable variance-based filtering of climatic features (**`preprocessing_climatic: 1`** to enable, **`0`** to disable).
 19. **Genetic Preprocessing Threshold**: Maximum allowed proportion of gaps per column in the alignment (**`preprocessing_threshold_genetic: 0.2`** in the example).
 20. **Climatic Preprocessing Threshold**: Minimum variance threshold to retain a climatic feature (**`preprocessing_threshold_climatic: 0.7`** in the example).
+21. **Mantel Test Permutations**: Number of permutations for the Mantel test (**`permutations_mantel_test: 999`** in the example).
+22. **Mantel Test Method**: Correlation method for the Mantel test (**`mantel_test_method: "pearson"`** in the example).
 
 
