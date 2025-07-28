@@ -9,7 +9,7 @@ Available analyses
 * [Metrics](https://github.com/tahiri-lab/aPhyloGeo/wiki/Metrics)
 
 Misc
-* [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Worflow)
+* [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/workflow)
 * [User preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
 * [Issues](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issues)
   * [Python 3.12 - Cython](https://github.com/tahiri-lab/aPhyloGeo/wiki/Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
