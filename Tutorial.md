@@ -3,10 +3,7 @@
 ## Description
 The study area was located in a northern region of the North Atlantic, including the Icelandic Sea, the Denmark Strait, and the Norwegian Sea. The specimens examined were collected as part of the IceAGE project (Icelandic marine Animals: Genetic and Ecology; Cruise ship M85/3 in 2011), which studied the deep continental slopes and abyssal waters around Iceland [Meißner et al., 2018](https://doi.org/10.1007/s12526-018-0884-7). The sampling period for the included specimens was from August 30 to September 22, 2011, and they were collected at depths ranging from 316 to 2568 m. Information on the sampling plan, sample processing, DNA extraction steps, PCR amplification, sequencing, and extracted and aligned DNA sequences is available in the [Uhlir et al., 2021](https://doi.org/10.7717/peerj.12379) article. Refer to the [example file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/Cumacea.fasta) and [csv file](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/Cumacea.csv) in the [datasets](https://github.com/tahiri-lab/aPhyloGeo/blob/main/datasets/Cumacea/) directory for guidance.
 
-
-
 ***
-
 
 ###  Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
 
@@ -59,7 +56,37 @@ pip install pandas aphylogeo
 ```
 
 ## Step-by-Step Guide
-### Import Necessary Modules:
+
+If you installed aPhyloGeo by downloading the source from this repository, go directly to [**Import Necessary Modules](#import-necessary-modules).
+
+If you installed the aPhyloGeo package from the Python Packaging Index (`pip install aphylogeo`), you only downloaded the package and not the example files. The next steps will guide you to obtain the example files and edit your params.yaml file to find them.
+
+### Download Example Files
+
+Download the `geo.csv` and `sequences.fasta` files from [this folder](https://github.com/tahiri-lab/aPhyloGeo/tree/main/datasets/example) and save them to your machine. Take note of their path (ex.: `C:\Users\myusername\Documents\testing_aphylogeo\example`).
+
+### Locate Parameters File
+
+Your parameters file is named `params.yaml` and saved as part of the aPhyloGeo package, in a directory named `aphylogeo`. If you do not know where it is, use the following command to find it.
+
+```bash
+pip show aphylogeo
+```
+
+The "Location" line will provide you with a full path.
+
+### Edit Parameters File
+
+In the params.yaml file, modify the "file_name" and "reference_gene_dir" values to match the path of the example files you saved. Example:
+
+```
+file_name: 'C:\Users\myusername\Documents\testing_aphylogeo\example\geo.csv'
+#...
+reference_gene_dir: 'C:\Users\myusername\Documents\testing_aphylogeo\example'
+```
+
+### Import Necessary Modules
+
 Start by importing the required modules:
 
 ```python3 
@@ -116,7 +143,15 @@ utils.filterResults(climaticTrees, geneticTrees, climatic_data)
 ```
 
 ### Save Results
-Save the aligned sequences and genetic trees to JSON files:
+
+You will need a `results` directory. If you downloaded the source code from GitHub, it already exists. Otherwise, create one:
+
+```python3
+import os
+os.makedirs("./results")
+```
+
+Then, save the aligned sequences and genetic trees to JSON files:
 
 ```python3 
 alignements.save_to_json(f"./results/aligned_{Params.reference_gene_file}.json")
@@ -184,5 +219,3 @@ Analyzing the consistent patterns and conflicting hypotheses across all trees wi
 
 * **Consensus Trees:** Calculate a consensus tree that summarizes the most common patterns across all trees.
 * **Identify Clades:** Focus on specific groups (clades) of interest for further investigation. 
-
-
