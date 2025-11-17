@@ -8,6 +8,8 @@ If you plan to contribute to the projet, using the source on GitHub is recommend
 
 ## Install from the Python Packaging Index
 
+Use the following command:
+
     ```bash
     pip install aphylogeo
     ```
