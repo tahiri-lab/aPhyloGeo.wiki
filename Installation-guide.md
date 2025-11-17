@@ -1,6 +1,20 @@
-Welcome to **aPhyloGeo**! This guide will help you set up and use the project with Poetry and Makefile.
+Welcome to **aPhyloGeo**!
 
-## Prerequisites
+You can install the aPhyloGeo package directly from the Python Packaging Index (PyPI), with pip. You can also set up and use the project from the source available on GitHub, with Poetry and Makefile.
+
+In most cases, using the Python Packaging index is recommended.
+
+If you plan to contribute to the projet, using the source on GitHub is recommended.
+
+## Install from the Python Packaging Index
+
+    ```bash
+    pip install aphylogeo
+    ```
+
+## Install from source on GitHub
+
+### Prerequisites
 
 Ensure you have the following installed on your machine:
 
@@ -11,7 +25,7 @@ Ensure you have the following installed on your machine:
     pip install poetry
     ```
 
-## Installation
+### Installation
 
 To install **aPhyloGeo**, follow these steps:
 
@@ -41,7 +55,7 @@ To install **aPhyloGeo**, follow these steps:
     pip install -r requirements.txt
     ```
 
-## Usage
+### Usage
 
 Once you have installed **aPhyloGeo**, you can use it by following these steps:
 
@@ -61,11 +75,12 @@ Once you have installed **aPhyloGeo**, you can use it by following these steps:
 
 4. Explore the features and functionalities of **aPhyloGeo**.
 
-## Common Tasks
+### Common Tasks
 
-### Running Tests
+#### Running Tests
 
 To run tests, use the Makefile:
 
-```bash
-make test
+    ```bash
+    make test
+    ```
