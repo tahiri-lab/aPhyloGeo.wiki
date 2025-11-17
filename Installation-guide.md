@@ -8,11 +8,9 @@ If you plan to contribute to the projet, using the source on GitHub is recommend
 
 ## Install from the Python Packaging Index
 
-Use the following command:
-
-    ```bash
-    pip install aphylogeo
-    ```
+```bash
+pip install aphylogeo
+```
 
 ## Install from source on GitHub
 
@@ -83,6 +81,6 @@ Once you have installed **aPhyloGeo**, you can use it by following these steps:
 
 To run tests, use the Makefile:
 
-    ```bash
-    make test
-    ```
+```bash
+make test
+```
