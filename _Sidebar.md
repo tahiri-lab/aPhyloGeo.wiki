@@ -1,5 +1,11 @@
+[Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
+
 General
-* [Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
+* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/General)
+* [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Workflow)
+* [Study Case](https://github.com/tahiri-lab/aPhyloGeo/wiki/Study-case)
+* [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines)
+* [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/References)
 
 Quick-Start Guide
 * [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/Quick%E2%80%90Start-Guide)
