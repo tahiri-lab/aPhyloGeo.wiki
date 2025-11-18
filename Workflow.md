@@ -2,7 +2,7 @@
 
 ## Algorithm Workflow
 
-![Algorithm Workflow](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow_en.png)
+[![Algorithm Workflow](https://github.com/tahiri-lab/aPhyloGeo/blob/main/img/workflow_en.png)](https://raw.githubusercontent.com/tahiri-lab/aPhyloGeo/main/img/workflow_en.png)
 
 The diagram above illustrates the workflow of the algorithm, consisting of several key blocks, each highlighted with a distinct color .
 
