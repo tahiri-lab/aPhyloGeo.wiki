@@ -68,5 +68,3 @@ poetry install
 - [Official Documentation – Activating Environments](https://python-poetry.org/docs/managing-environments/#activating-the-environment)
 - [Poetry 2.0 Migration Guide](https://blog.python-poetry.org/2023/02/poetry-2.0.0-released/)
 
----
-
