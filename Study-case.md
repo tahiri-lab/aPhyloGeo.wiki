@@ -54,7 +54,7 @@ These values underscore genetic differentiation and significant species delimita
 
 Interesting elements from the genetic data and aPhyloGeo analysis support the findings regarding the impact of climatic and geographic factors on Cumacea species distribution and genetic differentiation. Genetic evidence and environmental correlations highlight the role of natural selection in shaping marine biodiversity in response to climatic variations. 
 
-#Future Research Directions:
+# Future Research Directions:
 
 The upcoming version of the aPhyloGeo software will integrate a range of advanced statistical tests to further validate and enhance the results provided by the tool. This will include an in-depth analysis of correlations with highly mutagenic genetic zones, a comprehensive evaluation of the 3D structure of genetic sequences, and an overall optimization aimed at improving the tool's efficiency and applicability across various systems. 
 
