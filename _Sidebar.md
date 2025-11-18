@@ -20,3 +20,9 @@ Technical
 * [Metrics](https://github.com/tahiri-lab/aPhyloGeo/wiki/Metrics)
 * [Multiple Sequence Alignment Methods](https://github.com/tahiri-lab/aPhyloGeo/wiki/Multiple-Sequence-Alignment-Methods)
 * [Sequence Similarity Algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/Sequence-similarity-algorithms)
+
+Issues and Warnings
+* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issues-and-Warnings)
+* [Issue: Compatibility Issues with Python 3.12 and Cython Extensions ‐ MUSCLE Alignment](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issue:-Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
+* [Issue: Poetry Shell Deprecation (v2.0.0+)](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issue:-Poetry-Shell-Deprecation)
+* [Suppressed Warning: DeprecationWarning for 'cgi'](https://github.com/tahiri-lab/aPhyloGeo/wiki/Suppressed-Warning:-DeprecationWarning-for-'cgi')
