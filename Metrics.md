@@ -4,7 +4,7 @@ The comparison between phylogenetic trees (i.e., trees based on genetic data) an
 
 $$LS(T_1, T_2) = \sum_{i=1}^{n-1} \sum_{j=i}^{n} \lvert \delta(i,j) - \xi(i,j) \rvert$$
 
-where $T_1$ is the phylogenetic tree 1, $T_2$ is the phylogenetic tree 2, $i$ and $j$ are two species, $\delta(i,j)$ is the distance between specie $i$ and specie $j$ in $T_1$, $\xi(i,j)$ is the distance between specie $i$ and specie $j$ in $T_2$, and $n$ is the total number of species.
+where $T_1$ is the phylogenetic tree 1, $T_2$ is the phylogenetic tree 2, $i$ and $j$ are two species, $\delta(i,j)$ is the distance between species $i$ and species $j$ in $T_1$, $\xi(i,j)$ is the distance between species $i$ and species $j$ in $T_2$, and $n$ is the total number of species.
 
 # Robinson-Foulds distance
 The _RF_ distance between the phylogenetic tree ($T_1$) and reference tree ($T_2$) is the number of non-trivial bipartitions of $T_1$ that are not in $T_2$ plus the number of non-trivial bipartitions of $T_2$ that are not in $T_1$. This distance _RF_ between $T_1$ and $T_2$ is computed by the following formula:
