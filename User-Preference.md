@@ -42,12 +42,12 @@ statistical_test: '0' # Please select one ~ 0: Both test, 1: Mantel test, 2: Pro
 8. **Reference Gene Directory**: Directory containing reference gene data (`./datasets/example` in the example).
 9. **Reference Gene File**: File containing reference gene sequences (`sequences.fasta` in the example).
 10. **Make Debug Files**: Option to generate debug files (True or False).
-11. **Alignment Method**: Algorithm selection for sequence alignment (Options: `1: pairwiseAligner, 2: MUSCLE, 3: CLUSTALW, 4: MAFFT` in the example).
-12. **Distance Method**: Distance selection (Options: `1: Least-Square distance, 2: Robinson-Foulds distance, 3: Euclidean distance (DendroPY)` in the example).
-13. **Fit Method**: Gap selection elongation (Options: `1: Wider Fit by elongating with Gap (starAlignment), 2: Narrow-fit prevent elongation with gap when possible` in the example).
-14. **Tree Inference Method**: The choice of inference methods (Options: `1: BioPython consensus tree, 2: FastTree application` in the example).
+11. **Alignment Method**: Algorithm selection for sequence alignment (`1` in the example).
+12. **Distance Method**: Distance selection (`1` in the example).
+13. **Fit Method**: Gap selection elongation (`1` in the example).
+14. **Tree Inference Method**: The choice of inference methods (`1` in the example).
 15. **Rate Similarity**: The rate similarity between sequences to reduce and remove the sub-MSA with a high value of similarity.
-16. **Method Similarity**: The choice of similarity methods (Options: `1: Hamming distance, 2: Levenshtein distance, 3: Damerau-Levenshtein distance, 4: Jaro similarity, 5: Jaro-Winkler similarity, 6: Smith–Waterman similarity, 7: Jaccard similarity, 8: Sørensen-Dice similarity` in the example).
+16. **Method Similarity**: The choice of similarity methods (`1` in the example).
 17. **Genetic Preprocessing**: Enable or disable filtering of alignment columns with gaps (**`preprocessing_genetic: 1`** to enable, **`0`** to disable).
 18. **Climatic Preprocessing**: Enable or disable variance-based filtering of climatic features (**`preprocessing_climatic: 1`** to enable, **`0`** to disable).
 19. **Genetic Preprocessing Threshold**: Maximum allowed proportion of gaps per column in the alignment (**`preprocessing_threshold_genetic: 0.2`** in the example).
