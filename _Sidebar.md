@@ -24,4 +24,4 @@
 4. [Issues and Warnings](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.-Issues-and-Warnings)
 4.1 [Issue: Compatibility Issues with Python 3.12 and Cython Extensions ‐ MUSCLE Alignment](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.1-Issue:-Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
 4.2 [Issue: Poetry Shell Deprecation (v2.0.0+)](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.2-Issue:-Poetry-Shell-Deprecation)
-4.3 [Suppressed Warning: DeprecationWarning for 'cgi'][(https://github.com/tahiri-lab/aPhyloGeo/wiki/Suppressed-Warning:-DeprecationWarning-for-'cgi'](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.3-Suppressed-Warning:-DeprecationWarning-for-'cgi')
+4.3 [Suppressed Warning: DeprecationWarning for 'cgi'](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.3-Suppressed-Warning:-DeprecationWarning-for-'cgi')
