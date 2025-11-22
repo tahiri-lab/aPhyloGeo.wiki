@@ -11,11 +11,11 @@
 
 ## Getting Started
 
-To begin using **aPhyloGeo**, refer to the [installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide) for detailed instructions and usage guidelines.
+To begin using **aPhyloGeo**, refer to the [installation guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.1-Installation-guide) for detailed instructions and usage guidelines.
 
 ## Contributions
 
-We welcome contributions! If you would like to contribute to the project, please follow our [contribution guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines).
+We welcome contributions! If you would like to contribute to the project, please follow our [contribution guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.3-Contribution-Guidelines).
 
 ## License
 
