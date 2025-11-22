@@ -3,14 +3,19 @@
 
 
 1. [General](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.-General)
+
 1.1 [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.1-Workflow)
 1.2 [Study Case](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.2-Study-case)
 1.3 [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.3-Contribution-Guidelines)
 1.4 [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.4-References)
 
+
 2. [Quick-Start Guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.-Quick%E2%80%90Start-Guide)
+
 2.1 [Installation Guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.1-Installation-guide)
+
 2.2 [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.2-Tutorial)
+
 2.3 [User Preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.3-User-Preferences)
 2.4 [CLI](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.4-Command%E2%80%90Line-Interface-(CLI)-for-aPhyloGeo)
 
