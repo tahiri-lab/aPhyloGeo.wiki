@@ -1,28 +1,25 @@
 [Home](https://github.com/tahiri-lab/aPhyloGeo/wiki)
 
-General
-* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/General)
-* [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/Workflow)
-* [Study Case](https://github.com/tahiri-lab/aPhyloGeo/wiki/Study-case)
-* [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/Contribution-Guidelines)
-* [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/References)
+1. [General](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.-General)
+1.1 [Workflow](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.1-Workflow)
+1.2 [Study Case](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.2-Study-case)
+1.3 [Contribution Guidelines](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.3-Contribution-Guidelines)
+1.4 [References](https://github.com/tahiri-lab/aPhyloGeo/wiki/1.4-References)
 
-Quick-Start Guide
-* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/Quick%E2%80%90Start-Guide)
-* [Installation Guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/Installation-guide)
-* [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/Tutorial)
-* [User Preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/User-Preference)
-* [CLI](https://github.com/tahiri-lab/aPhyloGeo/wiki/Command%E2%80%90Line-Interface-(CLI)-for-aPhyloGeo)
+2. [Quick-Start Guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.-Quick%E2%80%90Start-Guide)
+2.1 [Installation Guide](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.1-Installation-guide)
+2.2 [Tutorial](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.2-Tutorial)
+2.3 [User Preferences](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.3-User-Preferences)
+2.4 [CLI](https://github.com/tahiri-lab/aPhyloGeo/wiki/2.4-Command%E2%80%90Line-Interface-(CLI)-for-aPhyloGeo)
 
-Technical
-* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/Technical)
-* [Dependencies](https://github.com/tahiri-lab/aPhyloGeo/wiki/Dependencies)
-* [Metrics](https://github.com/tahiri-lab/aPhyloGeo/wiki/Metrics)
-* [Multiple Sequence Alignment Methods](https://github.com/tahiri-lab/aPhyloGeo/wiki/Multiple-Sequence-Alignment-Methods)
-* [Sequence Similarity Algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/Sequence-similarity-algorithms)
+3. Technical [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.-Technical)
+3.1 [Dependencies](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.-1-Dependencies)
+3.2 [Metrics](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.2-Metrics)
+3.3 [Multiple Sequence Alignment Methods](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.3-Multiple-Sequence-Alignment-Methods)
+3.4 [Sequence Similarity Algorithms](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.4-Sequence-Similarity-Algorithms)
+3.5 [GitHub Codespaces](https://github.com/tahiri-lab/aPhyloGeo/wiki/3.5-GitHub-Codespaces)
 
-Issues and Warnings
-* [Overview](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issues-and-Warnings)
-* [Issue: Compatibility Issues with Python 3.12 and Cython Extensions ‐ MUSCLE Alignment](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issue:-Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
-* [Issue: Poetry Shell Deprecation (v2.0.0+)](https://github.com/tahiri-lab/aPhyloGeo/wiki/Issue:-Poetry-Shell-Deprecation)
-* [Suppressed Warning: DeprecationWarning for 'cgi'](https://github.com/tahiri-lab/aPhyloGeo/wiki/Suppressed-Warning:-DeprecationWarning-for-'cgi')
+4. [Issues and Warnings](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.-Issues-and-Warnings)
+4.1 [Issue: Compatibility Issues with Python 3.12 and Cython Extensions ‐ MUSCLE Alignment](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.1-Issue:-Compatibility-Issues-with-Python-3.12-and-Cython-Extensions-%E2%80%90-MUSCLE-Alignment)
+4.2 [Issue: Poetry Shell Deprecation (v2.0.0+)](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.2-Issue:-Poetry-Shell-Deprecation)
+4.3 [Suppressed Warning: DeprecationWarning for 'cgi'][(https://github.com/tahiri-lab/aPhyloGeo/wiki/Suppressed-Warning:-DeprecationWarning-for-'cgi'](https://github.com/tahiri-lab/aPhyloGeo/wiki/4.3-Suppressed-Warning:-DeprecationWarning-for-'cgi')
